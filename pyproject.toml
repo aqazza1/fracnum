@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fracnum"
+version = "0.1.0"
+description = "Small, tested NumPy tools for fractional calculus: Mittag-Leffler function, Grünwald-Letnikov and Caputo L1 derivatives, Adams-Bashforth-Moulton solver"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Qazza" }]
+dependencies = ["numpy>=1.22"]
+keywords = ["fractional calculus", "Caputo derivative", "Mittag-Leffler", "fractional differential equations", "numerical analysis"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
